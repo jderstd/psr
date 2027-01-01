@@ -106,16 +106,16 @@
         },
         {
             "name": "carthage-software/mago",
-            "version": "1.74.0",
+            "version": "1.74.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/carthage-software/mago.git",
-                "reference": "fa4a030836e3360129ff5bdac1a16cb843f01afa"
+                "reference": "61b38474881918a984c0a162b1426990e0a790e2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/carthage-software/mago/zipball/fa4a030836e3360129ff5bdac1a16cb843f01afa",
-                "reference": "fa4a030836e3360129ff5bdac1a16cb843f01afa",
+                "url": "https://api.github.com/repos/carthage-software/mago/zipball/61b38474881918a984c0a162b1426990e0a790e2",
+                "reference": "61b38474881918a984c0a162b1426990e0a790e2",
                 "shasum": ""
             },
             "require": {
@@ -158,7 +158,7 @@
             ],
             "support": {
                 "issues": "https://github.com/carthage-software/mago/issues",
-                "source": "https://github.com/carthage-software/mago/tree/1.74.0"
+                "source": "https://github.com/carthage-software/mago/tree/1.74.1"
             },
             "funding": [
                 {
@@ -166,7 +166,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-29T05:47:27+00:00"
+            "time": "2026-12-30T18:56:33+00:00"
         },
         {
             "name": "nikic/fast-route",
