@@ -16,16 +16,18 @@ class CreateJsonResponse
     /**
      * Create a success JSON response.
      */
-    public static function success(Response $response): CreateSuccessJsonResponse
-    {
+    public static function success(
+        Response $response,
+    ): CreateSuccessJsonResponse {
         return new CreateSuccessJsonResponse($response);
     }
 
     /**
      * Create a failure JSON response.
      */
-    public static function failure(Response $response): CreateFailureJsonResponse
-    {
+    public static function failure(
+        Response $response,
+    ): CreateFailureJsonResponse {
         return new CreateFailureJsonResponse($response);
     }
 }
